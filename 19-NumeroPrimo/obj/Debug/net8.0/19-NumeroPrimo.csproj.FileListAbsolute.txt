@@ -1,0 +1,14 @@
+C:\Users\RAFAEL\Desktop\C# Esteban\19-NumeroPrimo\bin\Debug\net8.0\19-NumeroPrimo.exe
+C:\Users\RAFAEL\Desktop\C# Esteban\19-NumeroPrimo\bin\Debug\net8.0\19-NumeroPrimo.deps.json
+C:\Users\RAFAEL\Desktop\C# Esteban\19-NumeroPrimo\bin\Debug\net8.0\19-NumeroPrimo.runtimeconfig.json
+C:\Users\RAFAEL\Desktop\C# Esteban\19-NumeroPrimo\bin\Debug\net8.0\19-NumeroPrimo.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\19-NumeroPrimo\bin\Debug\net8.0\19-NumeroPrimo.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\19-NumeroPrimo\obj\Debug\net8.0\19-NumeroPrimo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RAFAEL\Desktop\C# Esteban\19-NumeroPrimo\obj\Debug\net8.0\19-NumeroPrimo.AssemblyInfoInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\19-NumeroPrimo\obj\Debug\net8.0\19-NumeroPrimo.AssemblyInfo.cs
+C:\Users\RAFAEL\Desktop\C# Esteban\19-NumeroPrimo\obj\Debug\net8.0\19-NumeroPrimo.csproj.CoreCompileInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\19-NumeroPrimo\obj\Debug\net8.0\19-NumeroPrimo.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\19-NumeroPrimo\obj\Debug\net8.0\refint\19-NumeroPrimo.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\19-NumeroPrimo\obj\Debug\net8.0\19-NumeroPrimo.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\19-NumeroPrimo\obj\Debug\net8.0\19-NumeroPrimo.genruntimeconfig.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\19-NumeroPrimo\obj\Debug\net8.0\ref\19-NumeroPrimo.dll

@@ -1,0 +1,14 @@
+C:\Users\RAFAEL\Desktop\C# Esteban\10-Tabuada1a10For\bin\Debug\net8.0\10-Tabuada1a10For.exe
+C:\Users\RAFAEL\Desktop\C# Esteban\10-Tabuada1a10For\bin\Debug\net8.0\10-Tabuada1a10For.deps.json
+C:\Users\RAFAEL\Desktop\C# Esteban\10-Tabuada1a10For\bin\Debug\net8.0\10-Tabuada1a10For.runtimeconfig.json
+C:\Users\RAFAEL\Desktop\C# Esteban\10-Tabuada1a10For\bin\Debug\net8.0\10-Tabuada1a10For.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\10-Tabuada1a10For\bin\Debug\net8.0\10-Tabuada1a10For.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\10-Tabuada1a10For\obj\Debug\net8.0\10-Tabuada1a10For.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RAFAEL\Desktop\C# Esteban\10-Tabuada1a10For\obj\Debug\net8.0\10-Tabuada1a10For.AssemblyInfoInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\10-Tabuada1a10For\obj\Debug\net8.0\10-Tabuada1a10For.AssemblyInfo.cs
+C:\Users\RAFAEL\Desktop\C# Esteban\10-Tabuada1a10For\obj\Debug\net8.0\10-Tabuada1a10For.csproj.CoreCompileInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\10-Tabuada1a10For\obj\Debug\net8.0\10-Tabuada1a10For.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\10-Tabuada1a10For\obj\Debug\net8.0\refint\10-Tabuada1a10For.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\10-Tabuada1a10For\obj\Debug\net8.0\10-Tabuada1a10For.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\10-Tabuada1a10For\obj\Debug\net8.0\10-Tabuada1a10For.genruntimeconfig.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\10-Tabuada1a10For\obj\Debug\net8.0\ref\10-Tabuada1a10For.dll

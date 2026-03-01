@@ -1,0 +1,14 @@
+C:\Users\RAFAEL\Desktop\C# Esteban\3-CalculeD\bin\Debug\net8.0\3-CalculeD.exe
+C:\Users\RAFAEL\Desktop\C# Esteban\3-CalculeD\bin\Debug\net8.0\3-CalculeD.deps.json
+C:\Users\RAFAEL\Desktop\C# Esteban\3-CalculeD\bin\Debug\net8.0\3-CalculeD.runtimeconfig.json
+C:\Users\RAFAEL\Desktop\C# Esteban\3-CalculeD\bin\Debug\net8.0\3-CalculeD.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\3-CalculeD\bin\Debug\net8.0\3-CalculeD.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\3-CalculeD\obj\Debug\net8.0\3-CalculeD.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RAFAEL\Desktop\C# Esteban\3-CalculeD\obj\Debug\net8.0\3-CalculeD.AssemblyInfoInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\3-CalculeD\obj\Debug\net8.0\3-CalculeD.AssemblyInfo.cs
+C:\Users\RAFAEL\Desktop\C# Esteban\3-CalculeD\obj\Debug\net8.0\3-CalculeD.csproj.CoreCompileInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\3-CalculeD\obj\Debug\net8.0\3-CalculeD.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\3-CalculeD\obj\Debug\net8.0\refint\3-CalculeD.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\3-CalculeD\obj\Debug\net8.0\3-CalculeD.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\3-CalculeD\obj\Debug\net8.0\3-CalculeD.genruntimeconfig.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\3-CalculeD\obj\Debug\net8.0\ref\3-CalculeD.dll

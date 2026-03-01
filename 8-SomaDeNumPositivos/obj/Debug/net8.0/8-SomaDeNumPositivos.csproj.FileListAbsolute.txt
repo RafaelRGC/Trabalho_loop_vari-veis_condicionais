@@ -1,0 +1,14 @@
+C:\Users\RAFAEL\Desktop\C# Esteban\8-SomaDeNumPositivos\bin\Debug\net8.0\8-SomaDeNumPositivos.exe
+C:\Users\RAFAEL\Desktop\C# Esteban\8-SomaDeNumPositivos\bin\Debug\net8.0\8-SomaDeNumPositivos.deps.json
+C:\Users\RAFAEL\Desktop\C# Esteban\8-SomaDeNumPositivos\bin\Debug\net8.0\8-SomaDeNumPositivos.runtimeconfig.json
+C:\Users\RAFAEL\Desktop\C# Esteban\8-SomaDeNumPositivos\bin\Debug\net8.0\8-SomaDeNumPositivos.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\8-SomaDeNumPositivos\bin\Debug\net8.0\8-SomaDeNumPositivos.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\8-SomaDeNumPositivos\obj\Debug\net8.0\8-SomaDeNumPositivos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RAFAEL\Desktop\C# Esteban\8-SomaDeNumPositivos\obj\Debug\net8.0\8-SomaDeNumPositivos.AssemblyInfoInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\8-SomaDeNumPositivos\obj\Debug\net8.0\8-SomaDeNumPositivos.AssemblyInfo.cs
+C:\Users\RAFAEL\Desktop\C# Esteban\8-SomaDeNumPositivos\obj\Debug\net8.0\8-SomaDeNumPositivos.csproj.CoreCompileInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\8-SomaDeNumPositivos\obj\Debug\net8.0\8-SomaDeNumPositivos.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\8-SomaDeNumPositivos\obj\Debug\net8.0\refint\8-SomaDeNumPositivos.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\8-SomaDeNumPositivos\obj\Debug\net8.0\8-SomaDeNumPositivos.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\8-SomaDeNumPositivos\obj\Debug\net8.0\8-SomaDeNumPositivos.genruntimeconfig.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\8-SomaDeNumPositivos\obj\Debug\net8.0\ref\8-SomaDeNumPositivos.dll

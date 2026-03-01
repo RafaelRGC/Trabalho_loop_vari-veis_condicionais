@@ -1,0 +1,14 @@
+C:\Users\RAFAEL\Desktop\C# Esteban\11-PositivoNegativoZero\bin\Debug\net8.0\11-PositivoNegativoZero.exe
+C:\Users\RAFAEL\Desktop\C# Esteban\11-PositivoNegativoZero\bin\Debug\net8.0\11-PositivoNegativoZero.deps.json
+C:\Users\RAFAEL\Desktop\C# Esteban\11-PositivoNegativoZero\bin\Debug\net8.0\11-PositivoNegativoZero.runtimeconfig.json
+C:\Users\RAFAEL\Desktop\C# Esteban\11-PositivoNegativoZero\bin\Debug\net8.0\11-PositivoNegativoZero.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\11-PositivoNegativoZero\bin\Debug\net8.0\11-PositivoNegativoZero.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\11-PositivoNegativoZero\obj\Debug\net8.0\11-PositivoNegativoZero.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RAFAEL\Desktop\C# Esteban\11-PositivoNegativoZero\obj\Debug\net8.0\11-PositivoNegativoZero.AssemblyInfoInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\11-PositivoNegativoZero\obj\Debug\net8.0\11-PositivoNegativoZero.AssemblyInfo.cs
+C:\Users\RAFAEL\Desktop\C# Esteban\11-PositivoNegativoZero\obj\Debug\net8.0\11-PositivoNegativoZero.csproj.CoreCompileInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\11-PositivoNegativoZero\obj\Debug\net8.0\11-PositivoNegativoZero.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\11-PositivoNegativoZero\obj\Debug\net8.0\refint\11-PositivoNegativoZero.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\11-PositivoNegativoZero\obj\Debug\net8.0\11-PositivoNegativoZero.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\11-PositivoNegativoZero\obj\Debug\net8.0\11-PositivoNegativoZero.genruntimeconfig.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\11-PositivoNegativoZero\obj\Debug\net8.0\ref\11-PositivoNegativoZero.dll

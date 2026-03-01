@@ -1,0 +1,14 @@
+C:\Users\RAFAEL\Desktop\C# Esteban\20-DobroTriploRaizQ\bin\Debug\net8.0\20-DobroTriploRaizQ.exe
+C:\Users\RAFAEL\Desktop\C# Esteban\20-DobroTriploRaizQ\bin\Debug\net8.0\20-DobroTriploRaizQ.deps.json
+C:\Users\RAFAEL\Desktop\C# Esteban\20-DobroTriploRaizQ\bin\Debug\net8.0\20-DobroTriploRaizQ.runtimeconfig.json
+C:\Users\RAFAEL\Desktop\C# Esteban\20-DobroTriploRaizQ\bin\Debug\net8.0\20-DobroTriploRaizQ.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\20-DobroTriploRaizQ\bin\Debug\net8.0\20-DobroTriploRaizQ.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\20-DobroTriploRaizQ\obj\Debug\net8.0\20-DobroTriploRaizQ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RAFAEL\Desktop\C# Esteban\20-DobroTriploRaizQ\obj\Debug\net8.0\20-DobroTriploRaizQ.AssemblyInfoInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\20-DobroTriploRaizQ\obj\Debug\net8.0\20-DobroTriploRaizQ.AssemblyInfo.cs
+C:\Users\RAFAEL\Desktop\C# Esteban\20-DobroTriploRaizQ\obj\Debug\net8.0\20-DobroTriploRaizQ.csproj.CoreCompileInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\20-DobroTriploRaizQ\obj\Debug\net8.0\20-DobroTriploRaizQ.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\20-DobroTriploRaizQ\obj\Debug\net8.0\refint\20-DobroTriploRaizQ.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\20-DobroTriploRaizQ\obj\Debug\net8.0\20-DobroTriploRaizQ.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\20-DobroTriploRaizQ\obj\Debug\net8.0\20-DobroTriploRaizQ.genruntimeconfig.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\20-DobroTriploRaizQ\obj\Debug\net8.0\ref\20-DobroTriploRaizQ.dll

@@ -1,0 +1,14 @@
+C:\Users\RAFAEL\Desktop\C# Esteban\9-1a100While\bin\Debug\net8.0\9-1a100While.exe
+C:\Users\RAFAEL\Desktop\C# Esteban\9-1a100While\bin\Debug\net8.0\9-1a100While.deps.json
+C:\Users\RAFAEL\Desktop\C# Esteban\9-1a100While\bin\Debug\net8.0\9-1a100While.runtimeconfig.json
+C:\Users\RAFAEL\Desktop\C# Esteban\9-1a100While\bin\Debug\net8.0\9-1a100While.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\9-1a100While\bin\Debug\net8.0\9-1a100While.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\9-1a100While\obj\Debug\net8.0\9-1a100While.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RAFAEL\Desktop\C# Esteban\9-1a100While\obj\Debug\net8.0\9-1a100While.AssemblyInfoInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\9-1a100While\obj\Debug\net8.0\9-1a100While.AssemblyInfo.cs
+C:\Users\RAFAEL\Desktop\C# Esteban\9-1a100While\obj\Debug\net8.0\9-1a100While.csproj.CoreCompileInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\9-1a100While\obj\Debug\net8.0\9-1a100While.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\9-1a100While\obj\Debug\net8.0\refint\9-1a100While.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\9-1a100While\obj\Debug\net8.0\9-1a100While.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\9-1a100While\obj\Debug\net8.0\9-1a100While.genruntimeconfig.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\9-1a100While\obj\Debug\net8.0\ref\9-1a100While.dll

@@ -1,0 +1,14 @@
+C:\Users\RAFAEL\Desktop\C# Esteban\18-MediaIdade\bin\Debug\net8.0\18-MediaIdade.exe
+C:\Users\RAFAEL\Desktop\C# Esteban\18-MediaIdade\bin\Debug\net8.0\18-MediaIdade.deps.json
+C:\Users\RAFAEL\Desktop\C# Esteban\18-MediaIdade\bin\Debug\net8.0\18-MediaIdade.runtimeconfig.json
+C:\Users\RAFAEL\Desktop\C# Esteban\18-MediaIdade\bin\Debug\net8.0\18-MediaIdade.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\18-MediaIdade\bin\Debug\net8.0\18-MediaIdade.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\18-MediaIdade\obj\Debug\net8.0\18-MediaIdade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RAFAEL\Desktop\C# Esteban\18-MediaIdade\obj\Debug\net8.0\18-MediaIdade.AssemblyInfoInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\18-MediaIdade\obj\Debug\net8.0\18-MediaIdade.AssemblyInfo.cs
+C:\Users\RAFAEL\Desktop\C# Esteban\18-MediaIdade\obj\Debug\net8.0\18-MediaIdade.csproj.CoreCompileInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\18-MediaIdade\obj\Debug\net8.0\18-MediaIdade.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\18-MediaIdade\obj\Debug\net8.0\refint\18-MediaIdade.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\18-MediaIdade\obj\Debug\net8.0\18-MediaIdade.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\18-MediaIdade\obj\Debug\net8.0\18-MediaIdade.genruntimeconfig.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\18-MediaIdade\obj\Debug\net8.0\ref\18-MediaIdade.dll

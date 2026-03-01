@@ -1,0 +1,14 @@
+C:\Users\RAFAEL\Desktop\C# Esteban\12-5NumerosWhile\bin\Debug\net8.0\12-5NumerosWhile.exe
+C:\Users\RAFAEL\Desktop\C# Esteban\12-5NumerosWhile\bin\Debug\net8.0\12-5NumerosWhile.deps.json
+C:\Users\RAFAEL\Desktop\C# Esteban\12-5NumerosWhile\bin\Debug\net8.0\12-5NumerosWhile.runtimeconfig.json
+C:\Users\RAFAEL\Desktop\C# Esteban\12-5NumerosWhile\bin\Debug\net8.0\12-5NumerosWhile.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\12-5NumerosWhile\bin\Debug\net8.0\12-5NumerosWhile.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\12-5NumerosWhile\obj\Debug\net8.0\12-5NumerosWhile.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RAFAEL\Desktop\C# Esteban\12-5NumerosWhile\obj\Debug\net8.0\12-5NumerosWhile.AssemblyInfoInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\12-5NumerosWhile\obj\Debug\net8.0\12-5NumerosWhile.AssemblyInfo.cs
+C:\Users\RAFAEL\Desktop\C# Esteban\12-5NumerosWhile\obj\Debug\net8.0\12-5NumerosWhile.csproj.CoreCompileInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\12-5NumerosWhile\obj\Debug\net8.0\12-5NumerosWhile.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\12-5NumerosWhile\obj\Debug\net8.0\refint\12-5NumerosWhile.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\12-5NumerosWhile\obj\Debug\net8.0\12-5NumerosWhile.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\12-5NumerosWhile\obj\Debug\net8.0\12-5NumerosWhile.genruntimeconfig.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\12-5NumerosWhile\obj\Debug\net8.0\ref\12-5NumerosWhile.dll

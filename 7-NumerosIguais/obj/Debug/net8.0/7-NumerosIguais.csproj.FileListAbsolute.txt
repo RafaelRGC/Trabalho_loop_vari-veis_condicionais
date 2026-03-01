@@ -1,0 +1,14 @@
+C:\Users\RAFAEL\Desktop\C# Esteban\7-NumerosIguais\bin\Debug\net8.0\7-NumerosIguais.exe
+C:\Users\RAFAEL\Desktop\C# Esteban\7-NumerosIguais\bin\Debug\net8.0\7-NumerosIguais.deps.json
+C:\Users\RAFAEL\Desktop\C# Esteban\7-NumerosIguais\bin\Debug\net8.0\7-NumerosIguais.runtimeconfig.json
+C:\Users\RAFAEL\Desktop\C# Esteban\7-NumerosIguais\bin\Debug\net8.0\7-NumerosIguais.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\7-NumerosIguais\bin\Debug\net8.0\7-NumerosIguais.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\7-NumerosIguais\obj\Debug\net8.0\7-NumerosIguais.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RAFAEL\Desktop\C# Esteban\7-NumerosIguais\obj\Debug\net8.0\7-NumerosIguais.AssemblyInfoInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\7-NumerosIguais\obj\Debug\net8.0\7-NumerosIguais.AssemblyInfo.cs
+C:\Users\RAFAEL\Desktop\C# Esteban\7-NumerosIguais\obj\Debug\net8.0\7-NumerosIguais.csproj.CoreCompileInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\7-NumerosIguais\obj\Debug\net8.0\7-NumerosIguais.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\7-NumerosIguais\obj\Debug\net8.0\refint\7-NumerosIguais.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\7-NumerosIguais\obj\Debug\net8.0\7-NumerosIguais.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\7-NumerosIguais\obj\Debug\net8.0\7-NumerosIguais.genruntimeconfig.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\7-NumerosIguais\obj\Debug\net8.0\ref\7-NumerosIguais.dll

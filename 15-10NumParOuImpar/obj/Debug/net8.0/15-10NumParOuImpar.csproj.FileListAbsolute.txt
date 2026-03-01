@@ -1,0 +1,14 @@
+C:\Users\RAFAEL\Desktop\C# Esteban\15-10NumParOuImpar\obj\Debug\net8.0\15-10NumParOuImpar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RAFAEL\Desktop\C# Esteban\15-10NumParOuImpar\obj\Debug\net8.0\15-10NumParOuImpar.AssemblyInfoInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\15-10NumParOuImpar\obj\Debug\net8.0\15-10NumParOuImpar.AssemblyInfo.cs
+C:\Users\RAFAEL\Desktop\C# Esteban\15-10NumParOuImpar\obj\Debug\net8.0\15-10NumParOuImpar.csproj.CoreCompileInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\15-10NumParOuImpar\bin\Debug\net8.0\15-10NumParOuImpar.exe
+C:\Users\RAFAEL\Desktop\C# Esteban\15-10NumParOuImpar\bin\Debug\net8.0\15-10NumParOuImpar.deps.json
+C:\Users\RAFAEL\Desktop\C# Esteban\15-10NumParOuImpar\bin\Debug\net8.0\15-10NumParOuImpar.runtimeconfig.json
+C:\Users\RAFAEL\Desktop\C# Esteban\15-10NumParOuImpar\bin\Debug\net8.0\15-10NumParOuImpar.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\15-10NumParOuImpar\bin\Debug\net8.0\15-10NumParOuImpar.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\15-10NumParOuImpar\obj\Debug\net8.0\15-10NumParOuImpar.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\15-10NumParOuImpar\obj\Debug\net8.0\refint\15-10NumParOuImpar.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\15-10NumParOuImpar\obj\Debug\net8.0\15-10NumParOuImpar.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\15-10NumParOuImpar\obj\Debug\net8.0\15-10NumParOuImpar.genruntimeconfig.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\15-10NumParOuImpar\obj\Debug\net8.0\ref\15-10NumParOuImpar.dll

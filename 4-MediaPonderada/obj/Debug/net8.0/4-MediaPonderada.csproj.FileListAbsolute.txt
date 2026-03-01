@@ -1,0 +1,14 @@
+C:\Users\RAFAEL\Desktop\C# Esteban\4-MediaPonderada\bin\Debug\net8.0\4-MediaPonderada.exe
+C:\Users\RAFAEL\Desktop\C# Esteban\4-MediaPonderada\bin\Debug\net8.0\4-MediaPonderada.deps.json
+C:\Users\RAFAEL\Desktop\C# Esteban\4-MediaPonderada\bin\Debug\net8.0\4-MediaPonderada.runtimeconfig.json
+C:\Users\RAFAEL\Desktop\C# Esteban\4-MediaPonderada\bin\Debug\net8.0\4-MediaPonderada.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\4-MediaPonderada\bin\Debug\net8.0\4-MediaPonderada.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\4-MediaPonderada\obj\Debug\net8.0\4-MediaPonderada.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RAFAEL\Desktop\C# Esteban\4-MediaPonderada\obj\Debug\net8.0\4-MediaPonderada.AssemblyInfoInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\4-MediaPonderada\obj\Debug\net8.0\4-MediaPonderada.AssemblyInfo.cs
+C:\Users\RAFAEL\Desktop\C# Esteban\4-MediaPonderada\obj\Debug\net8.0\4-MediaPonderada.csproj.CoreCompileInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\4-MediaPonderada\obj\Debug\net8.0\4-MediaPonderada.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\4-MediaPonderada\obj\Debug\net8.0\refint\4-MediaPonderada.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\4-MediaPonderada\obj\Debug\net8.0\4-MediaPonderada.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\4-MediaPonderada\obj\Debug\net8.0\4-MediaPonderada.genruntimeconfig.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\4-MediaPonderada\obj\Debug\net8.0\ref\4-MediaPonderada.dll

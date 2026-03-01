@@ -1,0 +1,14 @@
+C:\Users\RAFAEL\Desktop\C# Esteban\13-NumerosEOperação\bin\Debug\net8.0\13-NumerosEOperação.exe
+C:\Users\RAFAEL\Desktop\C# Esteban\13-NumerosEOperação\bin\Debug\net8.0\13-NumerosEOperação.deps.json
+C:\Users\RAFAEL\Desktop\C# Esteban\13-NumerosEOperação\bin\Debug\net8.0\13-NumerosEOperação.runtimeconfig.json
+C:\Users\RAFAEL\Desktop\C# Esteban\13-NumerosEOperação\bin\Debug\net8.0\13-NumerosEOperação.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\13-NumerosEOperação\bin\Debug\net8.0\13-NumerosEOperação.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\13-NumerosEOperação\obj\Debug\net8.0\13-NumerosEOperação.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RAFAEL\Desktop\C# Esteban\13-NumerosEOperação\obj\Debug\net8.0\13-NumerosEOperação.AssemblyInfoInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\13-NumerosEOperação\obj\Debug\net8.0\13-NumerosEOperação.AssemblyInfo.cs
+C:\Users\RAFAEL\Desktop\C# Esteban\13-NumerosEOperação\obj\Debug\net8.0\13-NumerosEOperação.csproj.CoreCompileInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\13-NumerosEOperação\obj\Debug\net8.0\13-NumerosEOperação.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\13-NumerosEOperação\obj\Debug\net8.0\refint\13-NumerosEOperação.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\13-NumerosEOperação\obj\Debug\net8.0\13-NumerosEOperação.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\13-NumerosEOperação\obj\Debug\net8.0\13-NumerosEOperação.genruntimeconfig.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\13-NumerosEOperação\obj\Debug\net8.0\ref\13-NumerosEOperação.dll

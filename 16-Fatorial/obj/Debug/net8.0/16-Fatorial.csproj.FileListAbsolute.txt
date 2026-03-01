@@ -1,0 +1,14 @@
+C:\Users\RAFAEL\Desktop\C# Esteban\16-Fatorial\bin\Debug\net8.0\16-Fatorial.exe
+C:\Users\RAFAEL\Desktop\C# Esteban\16-Fatorial\bin\Debug\net8.0\16-Fatorial.deps.json
+C:\Users\RAFAEL\Desktop\C# Esteban\16-Fatorial\bin\Debug\net8.0\16-Fatorial.runtimeconfig.json
+C:\Users\RAFAEL\Desktop\C# Esteban\16-Fatorial\bin\Debug\net8.0\16-Fatorial.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\16-Fatorial\bin\Debug\net8.0\16-Fatorial.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\16-Fatorial\obj\Debug\net8.0\16-Fatorial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RAFAEL\Desktop\C# Esteban\16-Fatorial\obj\Debug\net8.0\16-Fatorial.AssemblyInfoInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\16-Fatorial\obj\Debug\net8.0\16-Fatorial.AssemblyInfo.cs
+C:\Users\RAFAEL\Desktop\C# Esteban\16-Fatorial\obj\Debug\net8.0\16-Fatorial.csproj.CoreCompileInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\16-Fatorial\obj\Debug\net8.0\16-Fatorial.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\16-Fatorial\obj\Debug\net8.0\refint\16-Fatorial.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\16-Fatorial\obj\Debug\net8.0\16-Fatorial.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\16-Fatorial\obj\Debug\net8.0\16-Fatorial.genruntimeconfig.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\16-Fatorial\obj\Debug\net8.0\ref\16-Fatorial.dll

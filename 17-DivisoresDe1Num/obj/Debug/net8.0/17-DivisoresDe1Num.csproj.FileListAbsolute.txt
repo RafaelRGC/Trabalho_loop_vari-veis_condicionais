@@ -1,0 +1,14 @@
+C:\Users\RAFAEL\Desktop\C# Esteban\17-DivisoresDe1Num\obj\Debug\net8.0\17-DivisoresDe1Num.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RAFAEL\Desktop\C# Esteban\17-DivisoresDe1Num\obj\Debug\net8.0\17-DivisoresDe1Num.AssemblyInfoInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\17-DivisoresDe1Num\obj\Debug\net8.0\17-DivisoresDe1Num.AssemblyInfo.cs
+C:\Users\RAFAEL\Desktop\C# Esteban\17-DivisoresDe1Num\obj\Debug\net8.0\17-DivisoresDe1Num.csproj.CoreCompileInputs.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\17-DivisoresDe1Num\bin\Debug\net8.0\17-DivisoresDe1Num.exe
+C:\Users\RAFAEL\Desktop\C# Esteban\17-DivisoresDe1Num\bin\Debug\net8.0\17-DivisoresDe1Num.deps.json
+C:\Users\RAFAEL\Desktop\C# Esteban\17-DivisoresDe1Num\bin\Debug\net8.0\17-DivisoresDe1Num.runtimeconfig.json
+C:\Users\RAFAEL\Desktop\C# Esteban\17-DivisoresDe1Num\bin\Debug\net8.0\17-DivisoresDe1Num.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\17-DivisoresDe1Num\bin\Debug\net8.0\17-DivisoresDe1Num.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\17-DivisoresDe1Num\obj\Debug\net8.0\17-DivisoresDe1Num.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\17-DivisoresDe1Num\obj\Debug\net8.0\refint\17-DivisoresDe1Num.dll
+C:\Users\RAFAEL\Desktop\C# Esteban\17-DivisoresDe1Num\obj\Debug\net8.0\17-DivisoresDe1Num.pdb
+C:\Users\RAFAEL\Desktop\C# Esteban\17-DivisoresDe1Num\obj\Debug\net8.0\17-DivisoresDe1Num.genruntimeconfig.cache
+C:\Users\RAFAEL\Desktop\C# Esteban\17-DivisoresDe1Num\obj\Debug\net8.0\ref\17-DivisoresDe1Num.dll
